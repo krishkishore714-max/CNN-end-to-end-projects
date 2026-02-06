@@ -1,0 +1,26 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment
+.env
+.venv
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Dataset - Exclude large data folders
+E waste data/
+modified-dataset/
+*.zip
+
+# Local files
+debug_model_path.py
+train_model.py
+E-Waste Generation Classification (3).ipynb
+E-Waste Image Classification Using EfficientNetV2B0 (Transfer Learning).docx
