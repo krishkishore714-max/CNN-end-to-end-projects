@@ -37,3 +37,6 @@ This is an end-to-end Deep Learning project that classifies E-Waste into 10 diff
 
 ## 🤝 Contributing
 Feel free to open an issue or submit a pull request if you have suggestions for improvements!
+
+deployed app link -: https://e-waste-project-lsdqjr7gnzcbnhjdmm3kn6.streamlit.app/
+
