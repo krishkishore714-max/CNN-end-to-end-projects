@@ -1,4 +1,3 @@
-
 import streamlit as st
 import tensorflow as tf
 from tensorflow.keras.models import load_model
@@ -136,13 +135,13 @@ with col1:
     uploaded_file = st.file_uploader("Choose or Paste an e-waste image...", type=["jpg", "jpeg", "png"])
     
     if uploaded_file:
-        image = Image.open(uploaded_file)
-        st.image(image, caption="Preview", use_column_width=True, channels="RGB")
-        
+        image = Image.open(uploaded_file).convert("RGB")
+        st.image(image, caption="Preview", width="stretch")
+
         # Preprocessing
         img = image.resize((128, 128))
-        img_array = np.array(img)
-        img_array = np.expand_dims(img_array, axis=0) # Batch dimension
+        img_array = np.array(img, dtype=np.float32) / 255.0
+        img_array = np.expand_dims(img_array, axis=0)  # Batch dimension
         # Note: EfficientNet usually expects 0-255 inputs if preprocessing is built-in.
         # Assuming model handles rescaling. If predictions are wrong, try dividing by 255.0
 
