@@ -1,42 +1,46 @@
-
 # 🌱 Eco-Smart E-Waste Classifier
 
-This is an end-to-end Deep Learning project that classifies E-Waste into 10 different categories using Transfer Learning (EfficientNetV2B0). The project is deployed as an interactive web application using Streamlit.
+This project classifies e-waste into 10 categories using a transfer-learning model based on EfficientNetV2B0 and an interactive Streamlit frontend.
 
-## 🚀 Features
-- **Instant Classification:** Upload or Paste an image to instantly identify the type of e-waste.
-- **10 Categories Supported:** Battery, Keyboard, Microwave, Mobile, Mouse, PCB, Player, Printer, Television, Washing Machine.
-- **Transfer Learning:** Custom trained EfficientNetV2B0 model for high accuracy.
-- **Modern UI:** Clean, dark-themed interface built with Streamlit.
+## Features
+- Upload an image and classify it instantly
+- Supports 10 waste categories:
+  - Battery
+  - Keyboard
+  - Microwave
+  - Mobile
+  - Mouse
+  - PCB
+  - Player
+  - Printer
+  - Television
+  - Washing Machine
+- Uses EfficientNetV2B0 transfer learning
+- Includes a cleaned Streamlit interface for real-time classification
 
-## 🛠️ Tech Stack
-- **Deep Learning:** TensorFlow, Keras (EfficientNetV2B0)
-- **Frontend:** Streamlit
-- **Image Processing:** PIL (Pillow), NumPy
-- **Deployment:** Streamlit Cloud
+## Tech stack
+- TensorFlow / Keras
+- Streamlit
+- PIL
+- NumPy
 
-## 📦 Components
-- `app.py`: Main Streamlit application.
-- `Efficient_classify.keras`: The trained Keras model.
-- `train_model.py`: Script used for training the model.
-- `requirements.txt`: List of dependencies.
+## Project files
+- `app.py` — Streamlit app
+- `train_model.py` — training script
+- `Efficient_classify.keras` — trained model
+- `requirements.txt` — dependency list
 
-## 🏃‍♂️ How to Run Locally
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/krishkishore714-max/CNN-end-to-end-projects.git
-   ```
-2. Install dependencies:
+## Run locally
+1. Create a virtual environment and install dependencies:
    ```bash
    pip install -r requirements.txt
    ```
-3. Run the app:
+2. Start the app:
    ```bash
    streamlit run app.py
    ```
 
-## 🤝 Contributing
-Feel free to open an issue or submit a pull request if you have suggestions for improvements!
-
-deployed app link -: https://e-waste-project-lsdqjr7gnzcbnhjdmm3kn6.streamlit.app/
+## Notes
+- The dataset folder and notebook are intentionally excluded from GitHub and should remain local for training.
+- The model accuracy is verified using the project test set and the same EfficientNetV2 preprocessing pipeline used in inference.
 
