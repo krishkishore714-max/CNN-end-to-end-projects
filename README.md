@@ -44,3 +44,5 @@ This project classifies e-waste into 10 categories using a transfer-learning mod
 - The dataset folder and notebook are intentionally excluded from GitHub and should remain local for training.
 - The model accuracy is verified using the project test set and the same EfficientNetV2 preprocessing pipeline used in inference.
 
+## 🔗 Live Demo
+[Try the Streamlit App](https://e-waste-project-lsdqjr7gnzcbnhjdmm3kn6.streamlit.app/)
